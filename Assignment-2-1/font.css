@@ -1,0 +1,44 @@
+@font-face {
+    font-family: "Neue Montreal";
+    src:url("./assest/fonts/PPNeueMontreal-Hairline.otf")
+    format("opentype");
+    font-weight:100;
+}
+
+@font-face {
+    font-family: "Neue Montreal";
+    src: url(./assest/fonts/PPNeueMontreal-Light.otf)
+    format("opentype");
+    font-family: 300;
+}
+
+@font-face{
+    font-family: "Neue Montreal";
+    src:url("./assest/fonts/PPNeueMontreal-Regular.otf")
+    format("opentype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Neue Montreal";
+    src: url(./assest/fonts/PPNeueMontreal-Semibold.otf)
+    format("opentype");
+    font-weight: 600;
+}
+
+body{
+    font-family: "Neue Montreal", sans-serif;
+   
+}
+
+h1{
+    font-weight: 500;
+}
+
+.redefine p{
+    font-size: 12px;
+}
+
+.d3 p{
+    font-size: 12px;
+}
