@@ -1,11 +1,13 @@
-## 1. Microsoft-Landing-Page-clone
+# 1. Microsoft-Landing-Page-clone
 
 * **Repository:** [View on GitHub](https://github.com/Utkarsh1260/Microsoft-Landing-Page-clone)
 * **Live Demo:** [View Live Demo](https://microsoft-landing-page-clone-pearl.vercel.app/)
 
 ---
 
-## 2. Assignment 1
+# 2. Assignments
+
+## 1. Assignment 1
 
 ### 🟢 Easy (POKEMON GEN I)
 
@@ -22,23 +24,33 @@
 * **Repository:** [View on GitHub](https://github.com/Utkarsh1260/Practice-Projects/tree/main/Assignment-1-Hard)
 * **Live Demo:** [View Live Demo](https://assignment-1-hard.vercel.app/)
 
+## 2. Assignment 2
+
+### 🟢 Easy -1 (Reload Designs)
+
+* **Repository:**  [View on GitHub](https://github.com/Utkarsh1260/Practice-Projects/tree/main/Assignment-2-1)
+* **Live Demo:** [View Live Demo](https://assignment-2-easy-1.vercel.app/)
+
+
 ---
 
-## 3. Practice Session Project 1 - Homely Website Clone
+# 3. Practice Session Projects
+
+## 1.  Homely Website Clone
 
 * **Repository:** [View on GitHub](https://github.com/Utkarsh1260/Practice-Projects/tree/main/homely-website-clone)
 * **Live Demo:** [View Live Demo](https://practice-projects-homely-website-cl.vercel.app/)
 
 ---
 
-## 4. Mini Hackathon 🚫
+# 4. Mini Hackathon 🚫
 
 * **Repository:** [View on GitHub](https://github.com/Utkarsh1260/Mini-Hackathon)
 * **Live Demo:** [View Live Demo](https://mini-hackathon-rho-two.vercel.app/)
 
 ---
 
-## 5. ShopSecure 🚫
+# 5. ShopSecure 🚫
 
 * **Repository:** [View on GitHub](https://github.com/Utkarsh1260/ShopSecure)
 * **Live Demo:** [View Live Demo](YOUR_LIVE_DEMO_LINK)
