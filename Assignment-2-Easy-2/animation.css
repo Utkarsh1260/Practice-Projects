@@ -1,0 +1,7 @@
+
+
+.nav-text button:hover {
+    background-color: #e63946;
+    color: white;
+    transform: translateY(-2px);
+}
