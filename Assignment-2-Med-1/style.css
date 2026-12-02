@@ -1,0 +1,234 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    padding: 20px 30px;
+    color: white;
+    background-color: #0D0B0C;
+}
+
+
+ul {
+    list-style: none;
+}
+
+button{
+    border: none;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo h1 {
+    font-size: 52px;
+}
+
+.cold-drinks {
+   
+    min-height: 250px;
+    display: flex;
+    gap: 20px;
+  
+}
+
+.food {
+    background-color: #0D0D0D;
+    min-height: 200px;
+      border: 1px solid rgba(128, 128, 128, 0.132);
+      border-radius: 12px;
+      display: flex;
+      gap: 40px;
+      padding: 10px;
+}
+
+hr {
+    height: 1.3px;
+    background-color: rgb(255, 123, 0);
+    margin-bottom: 10px;
+    margin-top: 10px;
+    border: none;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+footer .left {
+    display: flex;
+    gap: 10px;
+}
+
+footer p {
+     font-size: 12px;
+    
+}
+
+footer ul li {
+     font-size: 12px;
+  
+}
+
+.circle {
+    width: 5px;
+    background-color: rgb(255, 123, 0);
+    height: 5px;
+    border-radius: 50%;
+}
+
+.mid ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.mid p:first-child{
+    color: rgb(255, 123, 0);
+    font-weight: 600;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.mid p:nth-of-type(2),.mid p:nth-of-type(3){
+    font-size: 12px;
+    color: grey;
+}
+
+.right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.right i {
+    color:rgb(255, 123, 0);
+    border: 1.3px solid rgb(255, 123, 0);
+    border-radius: 50%;
+    padding: 3px;
+    font-size: 12px;
+}
+
+.food .left{
+
+   width: 300px;
+   max-height: 200px;
+   overflow: hidden;
+   background-image: url(./asset/images/non-veg.png);
+   background-size: cover;
+     background-position: center;
+         background-size: contain;
+  
+}
+
+
+
+.food .mid{
+   
+       width: 700px;
+       display: flex;
+       flex-direction: column;
+       gap: 5px;
+       color: white;
+}
+.food .right{
+
+       width: 300px;
+         background-image: url(./asset/images/botanical-leaf-pattern.svg);
+   background-size: cover;
+     background-position: center;
+         background-size: contain;
+}
+
+button{
+    border: 1px solid rgb(255, 123, 0);
+    border-radius: 15px;
+    padding: 5px 12px;
+    font-weight: 700;
+    color: #68411C;
+    width: fit-content;
+    margin-top: 5px;
+    color:  rgb(255, 123, 0);
+    background-color: transparent;
+}
+
+.cards{
+    background-color: #161111;
+    width: 200px;
+    height: 240px;
+    border: 1px solid rgba(128, 128, 128, 0.132);
+    border-radius: 10px;
+    position: relative;
+}
+
+.cards hr{
+    width: 30px;
+    background-color: rgb(255, 123, 0);
+    border: none;
+    margin: 0;
+}
+
+.cards .im{
+
+    height: 160px;
+   
+    overflow: hidden;
+
+}
+
+.im img{
+    width: 100%;
+    height: 100%;
+}
+
+.drink-content{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+}
+
+.cards h4{
+ font-size: 20px;
+
+ 
+}
+
+.cards p:first-of-type{
+    font-size: 12px;
+}
+
+.cards p:last-of-type{
+    font-weight: 600;
+    color: rgb(255, 123, 0);
+}
+
+
+.air{
+    color: rgb(255, 123, 0);
+    border: 1px solid rgb(255, 123, 0);
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border-radius: 15px;
+    padding: 3px 5px;
+    font-size: 1px;
+    position: absolute;
+    top: 10px;
+    left: 8px;
+}

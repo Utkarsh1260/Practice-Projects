@@ -1,0 +1,29 @@
+
+.cards, .food {
+  
+    transition: all 0.3s ease;
+}
+
+.cards:hover, .food:hover {
+    border: 1px solid rgb(255, 123, 0);
+    box-shadow: 
+        0 0 5px rgba(255, 123, 0, 0.5),
+        0 0 15px rgba(255, 123, 0, 0.4),
+        0 0 30px rgba(255, 123, 0, 0.2);
+}
+
+.logo h1 {
+    transition: all 2s ease;
+}
+
+.logo h1:hover {
+    color: #ffffffda;
+    text-shadow:
+        0 0 5px rgba(255, 255, 255, 0.9),
+        0 0 10px rgba(255, 255, 255, 0.8),
+        0 0 20px rgba(255, 255, 255, 0.7),
+        0 0 40px rgba(255, 255, 255, 0.5),
+        0 0 60px rgba(255, 255, 255, 0.3);
+}
+
+
