@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+body{
+    padding:50px 80px 10px 80px ;
+    color: white;
+    background-image: url(./asset/images/bg.png);
+}
+
+.s{
+ position: absolute;
+ left: 1245px;
+ top: 15px;
+ font-size: 14px;
+}
+
+.s2{
+    font-size: 24px;
+   position: absolute;
+   top: 30px;
+   line-height: 0;
+}
+
+.crds{
+    height: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.row1{
+    display: flex;
+    justify-content: space-between;
+}
+
+button{
+    border: none;
+    background-color: transparent;
+}
+
+
+
+.cc1{
+    background-color: #807f93c4;
+    width: 180px;
+    height: 250px;
+    border-radius: 18px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+    gap: 10px;
+}
+
+
+.cc1 img{
+    width: 100%;
+    height: 125px;
+     border-radius: 18px;
+     border:2px solid white;
+}
+
+.txt{
+    display: flex;
+    
+    align-items: center;
+    gap: 20px;
+}
+
+.txt p:last-of-type{
+    font-size: 9.5px;
+}
+
+
+.txt p:first-of-type{
+    font-size: 15px;
+}
+
+
+.txt p:last-of-type i{
+    font-size: 14px;
+    line-height: 0;
+    color: rgb(160, 154, 154);
+}
+
+
+
+.crds .cc1 .c-content button{
+    border: 2.5px solid #6a43a8;
+    border-radius: 15px;
+    width: 115px;
+color: white;
+padding: 5px 0;
+}
+
+.c-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+   
+}
+
+
