@@ -1,0 +1,87 @@
+nav .lis ul li {
+    position: relative;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Gradient underline */
+nav .lis ul li::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #ff1744, #ff5722, #ff9800);
+    border-radius: 10px;
+    box-shadow: 0 0 8px #ff5722;
+    transition: width 0.3s ease;
+}
+
+/* Hover effect */
+nav .lis ul li:hover {
+    color: #ffffff;
+    text-shadow:
+        0 0 5px rgba(255, 255, 255, 0.8),
+        0 0 12px rgba(255, 255, 255, 0.5),
+        0 0 20px rgba(255, 87, 34, 0.4);
+}
+
+/* Animate underline */
+nav .lis ul li:hover::after {
+    width: 100%;
+}
+
+
+body > .star-div .btn button {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Button hover glow */
+body > .star-div .btn button:hover {
+    color: #ffffff;
+
+    background: linear-gradient(120deg, #ff1744, #ff5722, #ff4081);
+
+    text-shadow:
+        0 0 5px rgba(255, 255, 255, 0.8),
+        0 0 12px rgba(255, 255, 255, 0.5),
+        0 0 20px rgba(255, 87, 34, 0.4);
+
+    box-shadow:
+        0 0 8px rgba(255, 87, 34, 0.5),
+        0 0 18px rgba(255, 23, 68, 0.5),
+        0 0 25px rgba(255, 64, 129, 0.3);
+
+    transform: translateY(-2px);
+}
+
+
+
+/* Image hover effect */
+body .three-divs .imgs {
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+/* Scale and neon border glow */
+body .three-divs .imgs:hover {
+    transform: scale(1.06);
+
+    box-shadow:
+        0 0 8px #ff1744,
+        0 0 15px #ff5722,
+        0 0 25px #ff4081;
+
+    border: 2px solid #ff5722;
+}
+
+/* Smooth image zoom */
+body .three-divs .imgs img {
+    transition: transform 0.4s ease;
+}
+
+body .three-divs .imgs:hover img {
+    transform: scale(1.08);
+}
