@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    background-color: #2C2631;
+    color: white;
+}
+
+
+
+.bg-div {
+    height: 400px;
+
+    clip-path: ellipse(100% 100% at 50% 0%);
+    
+}
+
+.bg-div > img{
+    width: 100%;
+    height: 100%;
+      filter: blur(1.5px) brightness(0.60);
+    transform: scale(1.02);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+.mint-now {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    width: 120px;
+    height: 50px;
+    background: #f6d66b;
+    color: #171717;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    clip-path: polygon(
+        0% 0,
+        91% 0,
+        94% 5%,
+        100% 5%,
+        100% 85%,
+        96% 100%,
+        5% 100%,
+        0 88%,
+        0 12%
+    );
+}
+
+.mint-now::before,
+.mint-now::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    width: 45px;
+    height: 100%;
+    pointer-events: none;
+}
+
+.mint-now::before {
+    left: 0;
+    background: repeating-linear-gradient(
+        65deg,
+        transparent 0 18px,
+        #171717 19px 23px,
+        transparent 24px 40px
+    );
+}
+
+.mint-now::after {
+    right: 0;
+    background: repeating-linear-gradient(
+        -65deg,
+        transparent 0 18px,
+        #171717 19px 23px,
+        transparent 24px 40px
+    );
+}
+
+
+nav {
+    top: 0.2px;
+
+    position: absolute;
+   
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+
+}
+
+nav .left {
+    width: 120px;
+    height: 50px;
+}
+
+nav .left img {
+    width: 100%;
+    height: 100%;
+
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+
+}
+
+nav .right i {
+    background-color: white;
+    color: black;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+
+.shin-text {
+    position: absolute;
+    top: 120px;
+    left: 325px;
+
+    width: 935px;
+    height: 100px;
+   
+    line-height: 0.8;
+}
+
+.shin-text h1 {
+    font-size: 80px;
+    word-spacing: 40px;
+
+}
+
+.shin-text p {
+    font-size: 20px;
+}
+
+.shin-text p:last-of-type {
+    margin-left: 520px;
+}
+
+
+.character-wrapper {
+    position: absolute;
+    top: 100px;
+    left: 500px;
+
+    width: 350px;
+    height: 475px;
+
+    overflow: hidden;
+
+      border-radius: 0 0 50% 50%;
+
+    z-index: 2;
+}
+
+.main-character {
+    width: 100%;
+    height: 100%;
+    
+}
+.bottom {
+       z-index: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px;
+}
+
+.bottom>p {
+    font-size: 26px;
+}
+
+.divider-design {
+
+    position: relative;
+    width: 62%;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Horizontal line */
+.divider-design::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: #d9b994;
+    box-shadow: 0 1px 3px #8c7b78;
+}
+
+/* Diamond shapes */
+.diamond {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    background: #f2cba6;
+    transform: rotate(45deg);
+    z-index: 2;
+}
+
+.diamond.left {
+    left: 3px;
+    width: 7px;
+    height: 7px;
+}
+
+.diamond.right {
+    right: 3px;
+    width: 7px;
+    height: 7px;
+}
+
+.diamond.center {
+    width: 13px;
+    height: 13px;
+    border: 2px solid #29232c;
+    outline: 1px solid #d9b994;
+    background: #f2cba6;
+}
+
+
+.b-text {
+    margin-top: 20px;
+
+    width: 820px;
+    display: flex;
+    gap: 65px;
+    color: rgb(185, 182, 182);
+    font-size: 14px;
+}
